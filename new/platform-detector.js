@@ -6,20 +6,20 @@ const PLATFORMS = {
     label: 'download_android',
     test: (ua) => /Android/i.test(ua),
     asset: /\.apk$/i,
-    fallback: 'https://github.com/ZeroMayo/AX-Player/releases/latest/download/io.zeromayo.axplayer.apk'
+    fallback: 'https://github.com/ZeroMayo/Prism-Player/releases/latest/download/io.zeromayo.axplayer.apk'
   },
   windows: {
     test: (ua) => /Windows NT|Win64|Win32|WOW64/i.test(ua),
     label: 'download_windows',
     asset: /win.*\.(exe|msi)$/i,
-    fallback: 'https://github.com/ZeroMayo/AX-Player/releases/latest/download/AXPlayer-win-Setup.exe'
+    fallback: 'https://github.com/ZeroMayo/Prism-Player/releases/latest/download/PrismPlayer-win-Setup.exe'
   },
   linux: {
     label: 'download_linux',
     // ChromeOS(CrOS)는 Android 앱도 데스크톱 리눅스 앱도 아니라서 제외한다
     test: (ua) => /Linux|X11/i.test(ua) && !/CrOS/i.test(ua),
     asset: /\.(AppImage|deb|rpm)$/i,
-    fallback: 'https://github.com/ZeroMayo/AX-Player/releases/latest/download/AXPlayer-linux-x64.AppImage'
+    fallback: 'https://github.com/ZeroMayo/Prism-Player/releases/latest/download/PrismPlayer-linux-x64.AppImage'
   }
 };
 
@@ -97,7 +97,7 @@ async function getLatestRelease(owner, repo) {
 }
 
 // 예시: ultralytics/yolov5
-getLatestRelease('ZeroMayo', 'AX-Player');
+getLatestRelease('ZeroMayo', 'Prism-Player');
 
 function getLang() {
     var lang = (navigator.languages != undefined)?navigator.languages[0]:navigator.language;
